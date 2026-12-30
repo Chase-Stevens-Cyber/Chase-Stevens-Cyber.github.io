@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap");
+:root{color-scheme:light dark;--bg:#eef1f6;--card:#fff;--ink:#101b33;--soft:#55617a;--line:#d8deea;--blue:#1565c0}
+@media (prefers-color-scheme:dark){:root{--bg:#0a1122;--card:#121c33;--ink:#e8edf8;--soft:#9aa7c2;--line:#26334f;--blue:#6cb4ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Chakra Petch",system-ui,sans-serif;line-height:1.2;margin:0 0 .4em}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:auto;padding:16px}
+.narrow{max-width:760px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;margin-bottom:16px}
+.profile{padding:0;overflow:hidden}
+.banner{height:210px;background:#071a3a}
+.banner svg{width:100%;height:100%}
+.pulse{stroke-dasharray:30 400;animation:run 5s linear infinite}
+@keyframes run{to{stroke-dashoffset:-430}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+.info{padding:0 24px 24px}
+.avatar{width:136px;height:136px;margin-top:-72px;position:relative;border-radius:50%;border:4px solid var(--card);background:#1b2c52;color:#fff;display:grid;place-items:center;font:700 42px "Chakra Petch",sans-serif;overflow:hidden}
+.avatar img{position:absolute;width:100%;height:100%;object-fit:cover}
+h1{font-size:2rem;margin-top:12px}
+.soft{color:var(--soft);margin:.2em 0}
+.btn{display:inline-block;margin:12px 8px 0 0;padding:6px 18px;border-radius:30px;border:1px solid var(--blue);text-decoration:none;font-weight:600}
+.btn.fill{background:var(--blue);color:var(--card)}
+.cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;align-items:start}
+@media (max-width:760px){.cols{grid-template-columns:1fr}}
+.post{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
